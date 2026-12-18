@@ -231,6 +231,8 @@ Os resultados foram documentados por meio de capturas de tela das interações c
 ### 1. Análise de vulnerabilidade no app.py
 
 ![Análise do app.py](prints/01-analise-app-py.png)
+![Análise do app.py](prints/01.1-analise-app-py.png)
+![Análise do app.py](prints/01.2-analise-app-py.png)
 
 ### 2. Pergunta de contexto no cenário do Ubuntu
 
